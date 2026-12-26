@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CoreTemplate/CoreTemplate.csproj" />
+  <Project Path="LogsDesign/LogsDesign.csproj" />
+  <Project Path="OOPConcept/OOPConcept.csproj" Id="1495ad57-edeb-4208-a507-3a03ef0f3d23" />
+  <Project Path="Report/Report.csproj" Id="ed72c3d1-181e-4ff1-add5-4f9c1eeed465" />
+</Solution>

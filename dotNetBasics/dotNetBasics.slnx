@@ -3,6 +3,7 @@
   <Project Path="Delegates/Delegates.csproj" Id="6f6d6e3e-40fb-4b1e-8033-3be5e0a7ffbd" />
   <Project Path="Interface/Interface.csproj" Id="6735cc75-0818-4d02-9031-ccdb6758b7ee" />
   <Project Path="LogsDesign/LogsDesign.csproj" />
+  <Project Path="MultiCastDeligate/MultiCastDeligate.csproj" Id="16a8613f-0a30-400f-97ff-70fe419c3e84" />
   <Project Path="NotePad/NotePad.csproj" Id="36234979-d8cd-4273-b9a4-5313e892d64c" />
   <Project Path="OOPConcept/OOPConcept.csproj" Id="1495ad57-edeb-4208-a507-3a03ef0f3d23" />
   <Project Path="Report/Report.csproj" Id="ed72c3d1-181e-4ff1-add5-4f9c1eeed465" />

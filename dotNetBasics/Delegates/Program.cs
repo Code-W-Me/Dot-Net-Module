@@ -20,9 +20,9 @@
             Console.WriteLine("Hello from Delegates");
         }
         static string Method2(string name)
-        { 
+        {
             return $"Hello, {name}!";
         }
     }
-    
+
 }

@@ -9,6 +9,7 @@ namespace MultiCastDeligate
         static void Main(string[] args)
         {
             
+            
             AnnualFunctions anFun = new AnnualFunctions();
             Console.WriteLine("Is VIP Guest is Here: " );
             Boolean ishere = Convert.ToBoolean(Console.ReadLine());
@@ -30,6 +31,9 @@ namespace MultiCastDeligate
             del += anFun.GoodBye;
             del += anFun.Packup;
             del.Invoke();
-        }
+
+       
+
+    }
     }
 }

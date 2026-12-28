@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="CoreTemplate/CoreTemplate.csproj" />
   <Project Path="Delegates/Delegates.csproj" Id="6f6d6e3e-40fb-4b1e-8033-3be5e0a7ffbd" />
+  <Project Path="Events/Events.csproj" Id="d2e2c9f7-5615-4384-a50e-fdcd08bb86e4" />
   <Project Path="Interface/Interface.csproj" Id="6735cc75-0818-4d02-9031-ccdb6758b7ee" />
   <Project Path="LogsDesign/LogsDesign.csproj" />
   <Project Path="MultiCastDeligate/MultiCastDeligate.csproj" Id="16a8613f-0a30-400f-97ff-70fe419c3e84" />

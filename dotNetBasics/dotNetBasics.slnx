@@ -6,6 +6,7 @@
   <Project Path="LogsDesign/LogsDesign.csproj" />
   <Project Path="MultiCastDeligate/MultiCastDeligate.csproj" Id="16a8613f-0a30-400f-97ff-70fe419c3e84" />
   <Project Path="NotePad/NotePad.csproj" Id="36234979-d8cd-4273-b9a4-5313e892d64c" />
+  <Project Path="Observerpattern/Observerpattern.csproj" Id="789c1f0a-e1a9-450c-93bf-e1030a9843f2" />
   <Project Path="OOPConcept/OOPConcept.csproj" Id="1495ad57-edeb-4208-a507-3a03ef0f3d23" />
   <Project Path="Report/Report.csproj" Id="ed72c3d1-181e-4ff1-add5-4f9c1eeed465" />
 </Solution>

@@ -1,15 +1,21 @@
 <Solution>
+  <Project Path="Cmath/Cmath.csproj" Id="ef91dd65-8c6f-4779-8edc-6cbe8702896a" />
   <Project Path="Collections/Collections.csproj" Id="ab75d120-6a15-49cf-9441-f54e0cc78685" />
+  <Project Path="CompanyAttribute/CompanyAttribute.csproj" Id="28870ee8-ce0f-4c18-937b-963c991f5951" />
   <Project Path="CoreTemplate/CoreTemplate.csproj" />
+  <Project Path="CustomAttribute/CustomAttribute.csproj" Id="5d1c9d4d-5b6b-433f-be3f-27cd898fb737" />
   <Project Path="Delegates/Delegates.csproj" Id="6f6d6e3e-40fb-4b1e-8033-3be5e0a7ffbd" />
+  <Project Path="EmpLib/EmpLib.csproj" Id="ee6ab18c-279d-4f01-8b49-bba0ef280180" />
   <Project Path="Events/Events.csproj" Id="d2e2c9f7-5615-4384-a50e-fdcd08bb86e4" />
   <Project Path="FileIO/FileIO.csproj" Id="d34791e1-5782-429b-84f4-5aa7e081d13c" />
   <Project Path="Generics/Generics.csproj" Id="52eebd87-3334-43a4-8b7e-2aaae054fb12" />
   <Project Path="Interface/Interface.csproj" Id="6735cc75-0818-4d02-9031-ccdb6758b7ee" />
+  <Project Path="JsonSerialzation/JsonSerialzation.csproj" Id="8427f551-827e-41bc-9501-a18c4e493e81" />
   <Project Path="LogsDesign/LogsDesign.csproj" />
   <Project Path="MultiCastDeligate/MultiCastDeligate.csproj" Id="16a8613f-0a30-400f-97ff-70fe419c3e84" />
   <Project Path="NotePad/NotePad.csproj" Id="36234979-d8cd-4273-b9a4-5313e892d64c" />
   <Project Path="Observerpattern/Observerpattern.csproj" Id="789c1f0a-e1a9-450c-93bf-e1030a9843f2" />
   <Project Path="OOPConcept/OOPConcept.csproj" Id="1495ad57-edeb-4208-a507-3a03ef0f3d23" />
+  <Project Path="Reflection/Reflection.csproj" Id="30f44f14-0776-4efb-bfda-9946945a4026" />
   <Project Path="Report/Report.csproj" Id="ed72c3d1-181e-4ff1-add5-4f9c1eeed465" />
 </Solution>

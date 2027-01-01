@@ -2,6 +2,7 @@
   <Project Path="Cmath/Cmath.csproj" Id="ef91dd65-8c6f-4779-8edc-6cbe8702896a" />
   <Project Path="Collections/Collections.csproj" Id="ab75d120-6a15-49cf-9441-f54e0cc78685" />
   <Project Path="CompanyAttribute/CompanyAttribute.csproj" Id="28870ee8-ce0f-4c18-937b-963c991f5951" />
+  <Project Path="ConnectedArchitecture/ConnectedArchitecture.csproj" Id="6a34f906-cb3b-4d33-aba1-6f6fd916d8b1" />
   <Project Path="CoreTemplate/CoreTemplate.csproj" />
   <Project Path="CSharpFeatures/CSharpFeatures.csproj" Id="b4f890d4-6ad3-4930-8533-05eaaa4a236f" />
   <Project Path="CustomAttribute/CustomAttribute.csproj" Id="5d1c9d4d-5b6b-433f-be3f-27cd898fb737" />

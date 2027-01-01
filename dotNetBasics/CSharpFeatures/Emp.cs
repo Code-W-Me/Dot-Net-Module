@@ -6,9 +6,9 @@
         public string Name { get; set; }
         public string Address { get; set; }
         //public double? Salary { get; set; }
-        public string getEmpDetails()
+        public void getEmpDetails()
         {
-            return $"Id {Id} , Name = {Name}, Address = {Address} ";
+            Console.WriteLine($"Id {Id} , Name = {Name}, Address = {Address} ");
         }
     }
 }

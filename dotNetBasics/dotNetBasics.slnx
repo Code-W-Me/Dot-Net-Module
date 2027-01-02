@@ -8,6 +8,7 @@
   <Project Path="CSharpFeatures/CSharpFeatures.csproj" Id="b4f890d4-6ad3-4930-8533-05eaaa4a236f" />
   <Project Path="CustomAttribute/CustomAttribute.csproj" Id="5d1c9d4d-5b6b-433f-be3f-27cd898fb737" />
   <Project Path="Delegates/Delegates.csproj" Id="6f6d6e3e-40fb-4b1e-8033-3be5e0a7ffbd" />
+  <Project Path="DisconnectedDatabase/DisconnectedDatabase.csproj" Id="a03008bf-30cd-4290-88ee-e9bc41e09c65" />
   <Project Path="EmpLib/EmpLib.csproj" Id="ee6ab18c-279d-4f01-8b49-bba0ef280180" />
   <Project Path="Events/Events.csproj" Id="d2e2c9f7-5615-4384-a50e-fdcd08bb86e4" />
   <Project Path="FileIO/FileIO.csproj" Id="d34791e1-5782-429b-84f4-5aa7e081d13c" />
